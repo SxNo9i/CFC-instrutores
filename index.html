@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Instrutores CFC</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/tema.css">
+  <!-- Acessibilidade -->
+  <meta name="theme-color" content="#0d6efd">
+</head>
+
+<body class="bg-light">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+      <span class="navbar-brand fw-bold">Instrutores CFC</span>
+      <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#loginModal">
+        Entrar
+      </button>
+    </div>
+  </nav>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="container pt-5 mt-4 mb-5">
+
+    <!-- BUSCA E FILTRO -->
+    <section aria-label="Busca de instrutores" class="mb-4">
+      <h1 class="h5 fw-bold text-center mb-3">Encontre um instrutor na sua região</h1>
+
+      <form class="row g-2">
+        <div class="col-12">
+          <label for="estado" class="form-label">Estado</label>
+          <select id="estado" class="form-select" aria-label="Selecione o estado">
+            <option selected>Selecione</option>
+            <option>RS</option>
+            <option>SC</option>
+            <option>PR</option>
+          </select>
+        </div>
+
+        <div class="col-12">
+          <label for="cidade" class="form-label">Cidade</label>
+          <input type="text" id="cidade" class="form-control" placeholder="Digite sua cidade">
+        </div>
+
+        <div class="col-12 d-grid">
+          <button class="btn btn-primary mt-2">Buscar Instrutores</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- LISTA DE INSTRUTORES -->
+    <section aria-label="Lista de instrutores">
+      <h2 class="h6 fw-bold mb-3">Instrutores Disponíveis</h2>
+
+      <!-- CARD INSTRUTOR -->
+      <article class="card mb-3 shadow-sm" role="article">
+        <div class="card-body">
+          <div class="d-flex align-items-center gap-3">
+            <img src="https://img.freepik.com/fotos-gratis/retrato-de-uma-mulher-sorridente-alegre-desistindo-polegares_171337-4170.jpg" alt="Foto do instrutor Joana Silva" class="rounded-circle w-25">
+
+            <div>
+              <h3 class="h6 mb-0">Joana Silva</h3>
+              <small class="text-muted">10 anos de experiência</small>
+            </div>
+          </div>
+
+          <hr>
+
+          <ul class="list-unstyled small">
+            <li><strong>Categoria:</strong> Carro e Moto</li>
+            <li><strong>Local:</strong> Porto Alegre - RS</li>
+            <li><strong>Preço:</strong> R$ 80,00 / aula</li>
+          </ul>
+
+          <div class="d-grid">
+            <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#perfilInstrutor">
+              Ver Perfil
+            </button>
+          </div>
+        </div>
+      </article>
+
+            <article class="card mb-3 shadow-sm" role="article">
+        <div class="card-body">
+          <div class="d-flex align-items-center gap-3">
+            <img src="https://img.freepik.com/fotos-gratis/uma-jovem-feliz-de-pe-isolada-sobre-uma-parede-branca_171337-18037.jpg?semt=ais_hybrid&w=740&q=80"  alt="Foto do instrutor João Silva" class="rounded-circle img-fluid w-25">
+
+            <div>
+              <h3 class="h6 mb-0">Maria Silva</h3>
+              <small class="text-muted">10 anos de experiência</small>
+            </div>
+          </div>
+
+          <hr>
+
+          <ul class="list-unstyled small">
+            <li><strong>Categoria:</strong> Carro e Moto</li>
+            <li><strong>Local:</strong> Florianopolis - SC</li>
+            <li><strong>Preço:</strong> R$ 80,00 / aula</li>
+          </ul>
+
+          <div class="d-grid">
+            <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#perfilInstrutor">
+              Ver Perfil
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+          <article class="card mb-3 shadow-sm" role="article">
+        <div class="card-body">
+          <div class="d-flex align-items-center gap-3">
+            <img src="https://st2.depositphotos.com/1662991/8837/i/450/depositphotos_88370500-stock-photo-mechanic-wearing-overalls.jpg" alt="Foto do instrutor João Silva" class="rounded-circle img-fluid w-25">
+
+            <div>
+              <h3 class="h6 mb-0">Heitor silva</h3>
+              <small class="text-muted">10 anos de experiência</small>
+            </div>
+          </div>
+
+          <hr>
+
+          <ul class="list-unstyled small">
+            <li><strong>Categoria:</strong> Carro e Moto</li>
+            <li><strong>Local:</strong> Curitiba - PR</li>
+            <li><strong>Preço:</strong> R$ 80,00 / aula</li>
+          </ul>
+
+          <div class="d-grid">
+            <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#perfilInstrutor">
+              Ver Perfil
+            </button>
+          </div>
+        </div>
+      </article>
+
+  </main>
+
+  <!-- FOOTER MOBILE -->
+  <footer class="bg-white border-top fixed-bottom">
+    <div class="container d-flex justify-content-around py-2">
+      <button class="btn btn-link text-decoration-none">🏠 Início</button>
+      <button class="btn btn-link text-decoration-none" data-bs-toggle="modal" data-bs-target="#cadastroUsuario">
+        👤 Usuário
+      </button>
+      <button class="btn btn-link text-decoration-none" data-bs-toggle="modal" data-bs-target="#cadastroInstrutor">
+        🚗 Instrutor
+      </button>
+    </div>
+  </footer>
+
+  <!-- MODAL PERFIL INSTRUTOR -->
+  <div class="modal fade" id="perfilInstrutor" tabindex="-1" aria-labelledby="perfilInstrutorLabel">
+    <div class="modal-dialog modal-dialog-centered modal-fullscreen-sm-down">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h6" id="perfilInstrutorLabel">Perfil do Instrutor</h2>
+          <button class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+
+        <div class="modal-body">
+          <div class="text-center mb-3">
+            <img src="https://via.placeholder.com/120" class="rounded-circle mb-2" alt="Foto do instrutor">
+            <h3 class="h6">João Silva</h3>
+            <small class="text-muted">Instrutor credenciado CFC</small>
+          </div>
+
+          <p><strong>Experiência:</strong> 10 anos</p>
+          <p><strong>Veículos:</strong> Carro e Moto</p>
+          <p><strong>Região:</strong> Porto Alegre - RS</p>
+          <p><strong>Preço:</strong> R$ 80,00 por aula</p>
+        </div>
+
+        <div class="modal-footer d-grid">
+          <button class="btn btn-success">Contratar Aula</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODELO DE CADASTRO INSTRUTOR -->
+  <div class="modal fade" id="cadastroInstrutor" tabindex="-1">
+    <div class="modal-dialog modal-fullscreen-sm-down">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="h6">Cadastro de Instrutor</h2>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body">
+          <form>
+            <label class="form-label">Nome Completo</label>
+            <input class="form-control mb-2">
+
+            <label class="form-label">Anos de Formação</label>
+            <input type="number" class="form-control mb-2">
+
+            <label class="form-label">Categorias</label>
+            <select class="form-select mb-2">
+              <option>Carro</option>
+              <option>Moto</option>
+              <option>Carro e Moto</option>
+            </select>
+
+            <label class="form-label">Preço por Aula</label>
+            <input class="form-control mb-3">
+
+            <button class="btn btn-primary w-100">Cadastrar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODELO DE CADASTRO USUÁRIO -->
+  <div class="modal fade" id="cadastroUsuario" tabindex="-1">
+    <div class="modal-dialog modal-fullscreen-sm-down">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="h6">Cadastro de Usuário</h2>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body">
+          <form>
+            <label class="form-label">Nome</label>
+            <input class="form-control mb-2">
+
+            <label class="form-label">E-mail</label>
+            <input type="email" class="form-control mb-2">
+
+            <label class="form-label">Cidade</label>
+            <input class="form-control mb-3">
+
+            <button class="btn btn-success w-100">Criar Conta</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
